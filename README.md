@@ -1,3 +1,5 @@
+[![CI](https://github.com/Arolexwalex/sandbox-quant-analyst/actions/workflows/ci.yml/badge.svg)](https://github.com/Arolexwalex/sandbox-quant-analyst/actions/workflows/ci.yml)
+
 # Sandboxed Quantitative Data Analyst
 
 An automated quantitative research pipeline that ingests historical equity prices, executes generated analysis scripts inside an isolated sandbox (`E2B` cloud sandbox when `E2B_API_KEY` is set, or an isolated subprocess with hard timeouts by default), automatically repairs runtime errors, and exports summary risk metrics and normalized performance charts.
